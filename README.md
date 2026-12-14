@@ -36,6 +36,8 @@ See [validation and evidence status](docs/validation.md) for the distinction bet
 ## Supporting material
 
 - [Architecture and design rationale](docs/architecture.md)
+- [Tenant access and quotas](docs/tenant-access-and-quotas.md)
+- [NGINX CDN integration](docs/nginx-cdn-integration.md)
 - [Illustrative sanitized NGINX configuration](examples/nginx-public-delivery.conf) — newly constructed example, not recovered production configuration or runtime-tested evidence.
 - [Validation and evidence status](docs/validation.md)
 
